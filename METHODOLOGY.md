@@ -111,6 +111,10 @@ Every placement must fall inside the vineyard's own AVA, allowing a short distan
 
 Outlines of the land under vine come from OpenStreetMap. An outline is matched to a vineyard by name or by place, and a person settles the doubtful matches. Where OpenStreetMap has no outline, one can be traced by hand over public-domain aerial photography from the US Geological Survey.
 
+### Elevation and soils
+
+Where a vineyard is placed at its own site or outlined, its elevation is read from the US Geological Survey's 3D Elevation Program and its soils from the USDA's soil survey. An outlined vineyard is read at points spread across its blocks, giving a range of elevations and the soil series under most of it; a vineyard with only a point is read there, and its elevation shown as "about". Where a vineyard isn't mapped, both come from the pages its sources cite, as the page words them ("Jory silty clay loam"), and are checked against those pages like any other fact. Its card's "How we know" says which.
+
 ### AVAs
 
 AVA boundaries and the dates each was recognised come from the UC Davis Library's public-domain AVA maps.
@@ -161,5 +165,7 @@ These are the main sources, by how many records cite them:
 - [UC Davis Library AVA boundaries](https://github.com/UCDavisLibrary/ava) (public domain).
 - [OpenStreetMap](https://www.openstreetmap.org/copyright) vineyard outlines (© OpenStreetMap contributors, ODbL), kept separate from the site's own data.
 - [US Geological Survey](https://www.usgs.gov) aerial imagery (public domain).
+- [USGS 3D Elevation Program](https://www.usgs.gov/3d-elevation-program) (public domain): vineyards' elevations.
+- [USDA NRCS Soil Survey](https://websoilsurvey.nrcs.usda.gov) (SSURGO, public domain): vineyards' soils.
 
 Automated source checks use [Jev](https://typesafe.ai) from TypeSafe AI. Drafting uses Claude from Anthropic.

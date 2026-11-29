@@ -16,7 +16,7 @@ The site's own code and data pipeline are not published here.
 
 ### The graph
 
-Every person, winery, vineyard, AVA, organization and event is a point, and every relationship between them is a line. Open one to see its story, its connections and the sources for each. A winery's card also says whether it's open today, with its hours, how bookings work and what a tasting costs, with a **Book** button where the winery takes bookings online. It also gives directions to each tasting room, the winery's website and phone, and a summary of the wines it makes, read from its federal label approvals and its own pages.
+Every person, winery, vineyard, AVA, organization and event is a point, and every relationship between them is a line. Open one to see its story, its connections and the sources for each. A winery's card also says whether it's open today, with its hours, how bookings work and what a tasting costs, with a **Book** button where the winery takes bookings online. It also gives directions to each tasting room, the winery's website and phone, and a summary of the wines it makes, read from its federal label approvals and its own pages. A vineyard's card gives the grapes it grows, its acres, its elevation and its soils (“140 acres planted at 320–630 feet, on Willakenzie soil”), from USGS's and USDA's surveys where it's mapped and from its cited pages elsewhere.
 
 At the foot of each card, **Keep exploring** suggests up to three records to open next, each with its reason: the next in a line of mentors, another winery buying from the same vineyard, a place founded the same year nearby.
 
@@ -60,7 +60,7 @@ Right-click a record on the graph, the map or in the list, or press and hold it 
 
 ### On a phone
 
-The whole site works on a phone, with the record in a sheet under the graph or the map, and in light and dark.
+The whole site works on a phone, with the record in a sheet under the graph or the map, and in light and dark. Add it to your home screen and it opens full screen like an app, with the toolbar's ‹ for Back.
 
 <p>
   <img src="screenshots/phone-record.jpg" width="300" alt="Domaine Serene on a phone, in dark mode, on the graph">
@@ -78,19 +78,19 @@ Every record has its own address. For example, [oregonwine.app/the-eyrie-vineyar
 
 ## What's in it
 
-As of 17 November 2026 (version 1.100):
+As of 29 November 2026 (version 1.106):
 
 | | Records |
 |---|---|
 | People | 2,625 |
 | Wineries | 1,193 |
 | Vineyards | 740 |
-| Organizations | 437 |
+| Organizations | 436 |
 | AVAs | 25 |
 | Events | 22 |
 | **Connections** | **14,346** |
 
-Alongside them are about 6,900 facts (the grapes a winery makes or a vineyard grows, wine styles, sizes, farming) and visiting details for nearly 600 tasting rooms. Every one cites its sources, about 60,000 citations to 20,000 pages on nearly 1,200 sites, and nearly nine in ten are verified against them; [How it's made](METHODOLOGY.md) explains how.
+Alongside them are about 8,000 facts (the grapes a winery makes or a vineyard grows, wine styles, sizes, farming, a vineyard's elevation and soils) and visiting details for nearly 600 tasting rooms. Every one cites its sources, about 60,000 citations to 20,000 pages on over 1,100 sites, and nine in ten are verified against them; [How it's made](METHODOLOGY.md) explains how.
 
 Coverage is strongest for the northern Willamette Valley, where Oregon's modern wine industry began and where most published history concentrates. The Walla Walla Valley and the Rocks District, which share Oregon's border, are included with their people and places. Southern Oregon and the Columbia Gorge are thinner.
 
