@@ -2,6 +2,14 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.106 · 29 November 2026
+
+**Back on the home-screen app**
+
+- Installed to a phone’s home screen, the toolbar has its ‹ Back again, as the app has no browser Back there
+- The strip under the phone’s clock is solid there, no longer showing the graph or map blurred behind it
+- 00 Wines is now shown sourcing from Koosah Vineyard
+
 ## 1.105 · 26 November 2026
 
 **Vineyards show their elevation and soils**
