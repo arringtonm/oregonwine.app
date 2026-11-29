@@ -2,6 +2,13 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.107 · 29 November 2026
+
+**Hours for about 45 more tasting rooms, and 200 more records checked**
+
+- Opening hours from the wineries’ own pages for about 45 more tasting rooms, from Ruby, Zerba and Apona to Siltstone, Edenvale and Bradley, and visiting details for about 60 more
+- About 200 more people, places and connections are verified against their sources, with corrections where a source showed a record was wrong
+
 ## 1.106 · 29 November 2026
 
 **Back on the home-screen app**
