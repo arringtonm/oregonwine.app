@@ -4,9 +4,10 @@ Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in 
 
 ## 1.110 · 5 December 2026
 
-**The trip map opens on wine country**
+**Start a trip from the map**
 
-- Before you add a stop, the trip’s map opens on the northern Willamette Valley, where most tasting rooms are, not the whole state
+- The trip’s map shows every tasting room, dimmed beneath your trip: pick one to add it, as well as searching by name, starting near you or from a town
+- Before you add a stop, the map opens on the northern Willamette Valley, where most tasting rooms are, not the whole state
 
 ## 1.109 · 5 December 2026
 
