@@ -34,6 +34,10 @@ Wineries at every tasting room they run, or where their wine is made. Vineyards 
 
 ![Argyle Winery on the map, with lines to the vineyards it buys from and the Dundee Hills around it](screenshots/map.jpg)
 
+### Plan a day of tastings
+
+**Add to trip** on a winery's card puts it on your day, and **Trip** in the toolbar lays the day out: the stops in your order (it can suggest a shorter one), the drive between each, when each room is open that day, how it takes bookings and what a tasting costs, with time for lunch. It warns when a room is closed, when a booking clashes or when the day runs late, and **Directions** hands the whole route to your maps app. Share a trip as a link, or print it. The site makes no bookings: reserve each tasting with the winery. Your trip stays in your browser.
+
 ### Ask
 
 Search by name, or ask a question in plain words: "Wineries near Domaine Serene", "Who makes the most Pinot gris?", "Which vineyard sells to the most wineries?", "Wineries founded since 2010". Answers are read from the records, never made up, say how much of the graph they rest on, and can be shown on the graph or the map.

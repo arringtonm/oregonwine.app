@@ -2,6 +2,15 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.109 · 5 December 2026
+
+**Plan a day of tastings**
+
+- The trip planner is open to everyone: Add to trip on a winery’s card, then Trip in the toolbar, to plan a day of tastings
+- Your day shows each stop’s hours that day, how it takes bookings and what a tasting costs, the drives between them and time for lunch, and warns when a room is closed or a booking clashes
+- Suggest a shorter order, Directions for the whole route in your maps app, a share link and print
+- It plans, it doesn’t book: reserve each tasting with the winery. Your trip stays in your browser (About’s Privacy section says what’s sent to Mapbox for drive times)
+
 ## 1.108 · 5 December 2026
 
 **About 250 more people and places from Southern Oregon, the Gorge and Walla Walla**
