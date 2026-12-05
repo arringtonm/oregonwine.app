@@ -2,6 +2,16 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.108 · 5 December 2026
+
+**About 250 more people and places from Southern Oregon, the Gorge and Walla Walla**
+
+- About 250 more people and places, and 800 more connections, from regional wine press on Southern Oregon, the Columbia Gorge and Walla Walla: 2Hawk and its estate vineyard near Medford, Ancient Stones and Siren Song in the Rocks District, Maryhill’s owners, and dozens of Southern Oregon vineyards with the wineries they sell to
+- 13 more wineries from the Oregon Wine Board’s directory of tasting rooms
+- About 120 newer case and acreage figures, so a card shows a winery’s or vineyard’s latest size
+- Nearly 1,000 more records and figures verified against their sources, and 13 records that appeared twice under slightly different names merged
+- Zena Crown and Witness Tree vineyards are now on the map, with their elevation and soils
+
 ## 1.107 · 29 November 2026
 
 **Hours for about 45 more tasting rooms, and 200 more records checked**

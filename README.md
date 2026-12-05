@@ -78,21 +78,21 @@ Every record has its own address. For example, [oregonwine.app/the-eyrie-vineyar
 
 ## What's in it
 
-As of 29 November 2026 (version 1.106):
+As of 5 December 2026 (version 1.108):
 
 | | Records |
 |---|---|
-| People | 2,625 |
-| Wineries | 1,193 |
-| Vineyards | 740 |
-| Organizations | 436 |
-| AVAs | 25 |
-| Events | 22 |
-| **Connections** | **14,346** |
+| People | 2,729 |
+| Wineries | 1,258 |
+| Vineyards | 818 |
+| Organizations | 444 |
+| AVAs | 26 |
+| Events | 27 |
+| **Connections** | **15,179** |
 
 Alongside them are about 8,000 facts (the grapes a winery makes or a vineyard grows, wine styles, sizes, farming, a vineyard's elevation and soils) and visiting details for nearly 600 tasting rooms. Every one cites its sources, about 60,000 citations to 20,000 pages on over 1,100 sites, and nine in ten are verified against them; [How it's made](METHODOLOGY.md) explains how.
 
-Coverage is strongest for the northern Willamette Valley, where Oregon's modern wine industry began and where most published history concentrates. The Walla Walla Valley and the Rocks District, which share Oregon's border, are included with their people and places. Southern Oregon and the Columbia Gorge are thinner.
+Coverage is strongest for the northern Willamette Valley, where Oregon's modern wine industry began and where most published history concentrates. The Walla Walla Valley and the Rocks District, which share Oregon's border, are included with their people and places. Southern Oregon and the Columbia Gorge are thinner, though filling in: in December 2026 a reading of regional wine press added about 250 people and places there and in Walla Walla.
 
 ## Reporting a problem
 
