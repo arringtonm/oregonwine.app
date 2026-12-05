@@ -2,6 +2,12 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.110 · 5 December 2026
+
+**The trip map opens on wine country**
+
+- Before you add a stop, the trip’s map opens on the northern Willamette Valley, where most tasting rooms are, not the whole state
+
 ## 1.109 · 5 December 2026
 
 **Plan a day of tastings**
