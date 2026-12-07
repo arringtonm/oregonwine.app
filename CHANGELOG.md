@@ -2,6 +2,12 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.112 · 7 December 2026
+
+**A clear header in the home-screen app on iOS 26**
+
+- On iPhones with iOS 26, the top of the header in the home-screen app should no longer look blurred on the graph and map
+
 ## 1.111 · 7 December 2026
 
 **Opening hours for 140 more tasting rooms**
