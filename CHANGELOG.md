@@ -2,6 +2,16 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.111 · 7 December 2026
+
+**Opening hours for 140 more tasting rooms**
+
+- Opening hours for 416 of 633 tasting rooms, up from 274, read from the wineries’ own pages, with tastings, prices, booking links and amenities for many more
+- Rooms that seat tastings at set times (11, 1 and 3) show those as their hours, open from the first to the end of the last
+- Where a winery’s own pages give different hours, the card shows both and says so, and the trip planner warns you to check before going
+- Details not yet verified are marked with an “i”: hover or tap it to see where they come from
+- With a record selected, the map fades the other wineries and vineyards less, so their names stay readable
+
 ## 1.110 · 5 December 2026
 
 **Start a trip from the map**
