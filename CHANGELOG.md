@@ -2,6 +2,17 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.113 · 8 December 2026
+
+**Plan my day: the trip planner proposes a day for you**
+
+- Plan my day: choose a region (and, if you like, the parts of it you want), a day and what you like to drink, and the planner proposes a day of tasting rooms with lunch, each stop with why it is there; Swap any stop, see another day, or fill the rest of a day you have started
+- Eight curated days, each built around a story (the pioneers, one vineyard and four wineries, students of Rollin Soles, the Rocks District) or a walkable town, with pages of their own
+- Plan a day around a winery, vineyard or person from its card, and Plan this day from a day-trip answer in Ask
+- On the day, the trip shows the next stop large with when to leave, what to ask about there, and I’m here; running late moves the rest of the day on and warns of a missed last seating, and the day keeps working without signal once opened that morning
+- Save trips, mark wineries visited or favourite and add notes, all kept in your browser; visited wineries show on the map, and Next time suggests wineries like your favourites
+- The trip map uses the map’s own markers, groups walkable rooms (“Downtown Carlton · 31 rooms”), suggests rooms along the way between stops, includes Washington rooms, and keeps your trip when you open a winery’s card from it
+
 ## 1.112 · 7 December 2026
 
 **A clear header in the home-screen app on iOS 26**
