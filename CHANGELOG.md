@@ -2,6 +2,15 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.114 · 8 December 2026
+
+**Ask names the biggest producers by how much wine they make**
+
+- Ask the largest producer of a grape, or the biggest wineries, and it ranks wineries by how much wine they make (cases a year) and vineyards by acres planted, saying plainly that a winery’s figure is all its wines, not that grape alone
+- “Who has bottled the most different Chardonnays?” counts each winery’s approved labels, explained in plain words
+- Size figures say whose they are where they aren’t the winery’s own, such as a shared winery or a custom-crush facility; seven figures where a year had been read as the amount are corrected, and six Washington wineries and vineyards are marked outside Oregon
+- On phones, the tour no longer covers the trip planner or a connection you’ve just found
+
 ## 1.113 · 8 December 2026
 
 **Plan my day: the trip planner proposes a day for you**
