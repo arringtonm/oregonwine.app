@@ -2,6 +2,17 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.116 · 10 December 2026
+
+**Ask answers visiting questions, and figures say when sources differ**
+
+- Ask answers visiting questions from each tasting room’s details, in the card’s own words: “do I need a reservation at Domaine Serene”, “dog friendly wineries in Carlton”, “wineries that take groups of 12”, “open Sunday near Newberg”, “wineries near McMinnville with walk-ins”; each list says how many rooms it could judge and marks details not yet verified
+- “Biggest producers by cases a year”, “largest vineyards by acreage” and similar now rank wineries and vineyards by size, with case figures for 59 more wineries
+- Where two sources give very different figures a few years apart, the card and Ask show both, newer first
+- Closing a connection returns to the card you opened it from; on phones the sheet’s grip drags again, and the tour’s Timeline step shows the year bar
+- At wide widths the tour sits beside the trip planner rather than over it; Esc in the search box no longer also ends the tour, and About closes on the first Esc
+- The “i” after details not yet verified opens its note on a click, like the other “i” marks, instead of a hover label that was cut off
+
 ## 1.115 · 10 December 2026
 
 **Buttons on a record that answer every click**
