@@ -2,6 +2,14 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.115 · 10 December 2026
+
+**Buttons on a record that answer every click**
+
+- On tablets and narrow windows with a mouse or trackpad, Save, Share and a connection’s × now respond to clicks (they answered only taps and the keyboard)
+- Ask answers stay current after each update to the site, rather than repeating an earlier answer
+- Behind the scenes, automated tests now walk through the site the way readers do, from the tour to planning a day, and test browsers are no longer counted as visits
+
 ## 1.114 · 8 December 2026
 
 **Ask names the biggest producers by how much wine they make**
