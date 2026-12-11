@@ -2,6 +2,14 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.117 · 11 December 2026
+
+**Ask reads trickier questions, and Esc closes in one press**
+
+- Ask reads more questions as meant: “who trained under David Lett” answers about David Lett, not someone whose story mentions him; “how many wineries closed since 2015” counts closings by the year each closed, saying how many closed wineries have a known year; “which wineries buy fruit from Shea Vineyard” lists every buyer with how each buys
+- For screen readers and voice control, the Trip button is named for what it shows (“Trip 1 stop”), and the trip’s notices and Explore Connections’ suggestions sit in their own parts of the page
+- One Esc now closes Share’s menu and the connections link’s panel (a label no longer pops up on the button it returns to), and closing a connection returns you to the card’s connections link
+
 ## 1.116 · 10 December 2026
 
 **Ask answers visiting questions, and figures say when sources differ**
