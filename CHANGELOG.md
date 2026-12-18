@@ -2,6 +2,16 @@
 
 Every release of [oregonwine.app](https://www.oregonwine.app), newest first, in the words of the site's own "What's new". Versions before 1.0 were not numbered; they are summarised by day at the end.
 
+## 1.118 · 17 December 2026
+
+**About 1,100 more records verified, and wineries’ own websites as sources**
+
+- About 1,100 more people, places and connections are verified, read again against their sources. Where a source confirms a connection but not one detail of it, such as an end year, the connection is verified and the “i” beside that detail says it isn’t yet
+- Wineries’ and vineyards’ own websites (their about, story, vineyards and visiting pages) are now cited on about 600 records, adding about 140 production and acreage figures and some vineyard elevations and soils
+- “Closed today” and trip plans know the holiday closures tasting rooms announce, such as Christmas, New Year’s and winter breaks
+- Fewer figures are shown side by side: where a winery simply grew, the card gives the newer figure, and a figure that counted one vineyard, block or grape rather than the whole estate is marked unverified
+- For screen readers, the filters panel is announced correctly on every screen size
+
 ## 1.117 · 11 December 2026
 
 **Ask reads trickier questions, and Esc closes in one press**
